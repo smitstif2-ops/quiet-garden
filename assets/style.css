@@ -33,3 +33,7 @@ footer img { width: 3rem; height: auto; mix-blend-mode: multiply; }
 h1.lone { margin-top: 1.75rem; }
 summary { padding-left: 1.1rem; text-indent: -1.1rem; }
 @media (max-width: 34rem) { nav .name { flex-basis: 100%; padding-bottom: 0; } nav { gap: 0 1.1rem; } }
+.card { display: grid; grid-template-columns: 7rem 1fr; gap: 1.1rem; align-items: center; margin-top: 1rem; background: var(--card); color: var(--sumi); text-decoration: none; }
+.card img { display: block; width: 100%; height: auto; }
+.card span { padding: .6rem 1rem .6rem 0; }
+.card b { display: block; color: var(--moss); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
